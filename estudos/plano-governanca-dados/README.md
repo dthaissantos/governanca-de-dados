@@ -1,6 +1,6 @@
 # Plano de Governança de Dados
 
-**Thais Santos | Estudo colaborativo — Grupo 5**
+**Thais Santos | Estudo colaborativo**
 
 Estudo acadêmico com cenário hipotético de tecnologia em saúde. Entrega: assessment de maturidade e Canvas de dez blocos. Não houve implantação ou impacto medido.
 
